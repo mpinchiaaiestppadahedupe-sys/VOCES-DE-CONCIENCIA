@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#121412">
+<meta name="description" content="Voces de Conciencia: crónicas y reflexiones sobre ética, moral y sociedad peruana.">
+<title>Voces de Conciencia — Diario de una conciencia crítica</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Great+Vibes&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#121412;--ink2:#191c17;--olive:#4b5320;--olive2:#66713a;--gold:#b59a5b;--paper:#eae3d2;--paper2:#f2ecdf;--paper-ink:#29291f;--muted:#a8a18f;--line:rgba(181,154,91,.28);--serif:'Cormorant Garamond',Georgia,serif;--sans:Inter,Arial,sans-serif;--script:'Great Vibes',cursive}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ink);color:#eee9dc;font-family:var(--sans);line-height:1.5}button,input,textarea,select{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid var(--gold);outline-offset:3px}.wrap{width:min(1240px,calc(100% - 42px));margin:auto}.masthead{border-bottom:1px solid var(--line);background:radial-gradient(ellipse at 50% 0%,#30351e 0%,#171a14 56%,#121412 100%);position:relative;overflow:hidden}.masthead:before,.masthead:after{content:"";position:absolute;width:180px;height:180px;border:1px solid rgba(181,154,91,.16);border-radius:50%;pointer-events:none}.masthead:before{left:-100px;top:30px}.masthead:after{right:-100px;bottom:-120px}.topline{display:flex;align-items:center;justify-content:space-between;padding:22px 0;color:#c5b991;font-size:10px;letter-spacing:3px;text-transform:uppercase;border-bottom:1px solid var(--line)}.topline .edition{font-family:var(--serif);font-style:italic;letter-spacing:1px;text-transform:none;font-size:15px}.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center;padding:62px 0 72px;position:relative}.hero-copy{order:1}.eyebrow{color:var(--gold);font-size:10px;letter-spacing:4px;text-transform:uppercase}.hero h1{font-family:var(--script);font-size:clamp(76px,10vw,132px);font-weight:400;line-height:.82;color:var(--paper);margin:18px 0 22px;text-shadow:0 8px 35px #0008}.hero h1 span{display:block;margin-left:50px;color:#c9bd91}.subtitle{font-family:var(--serif);font-size:clamp(23px,3vw,34px);font-style:italic;line-height:1.15;color:#e2dac6;max-width:600px}.manifesto{font-family:var(--serif);font-size:20px;line-height:1.55;color:#c7c0ae;max-width:550px;margin:24px 0 28px}.signature{font-family:var(--script);font-size:43px;color:var(--gold);line-height:1}.role{color:#aaa58f;text-transform:uppercase;font-size:10px;letter-spacing:3px;margin-top:7px}.hero-photo{order:2;display:flex;justify-content:center;position:relative}.portrait-frame{width:min(390px,78vw);aspect-ratio:4/5;padding:10px;border:1px solid var(--gold);outline:1px solid rgba(181,154,91,.55);outline-offset:7px;border-radius:48% 48% 8px 8px;box-shadow:0 25px 70px #000b;position:relative;background:#26291c}.portrait-frame:after{content:"";position:absolute;inset:17px;border:1px solid rgba(181,154,91,.55);border-radius:48% 48% 3px 3px;pointer-events:none}.portrait-frame img{width:100%;height:100%;object-fit:cover;object-position:center 35%;border-radius:47% 47% 3px 3px;display:block;filter:sepia(.12) contrast(1.03)}.portrait-caption{position:absolute;bottom:-27px;right:0;color:var(--gold);font-family:var(--serif);font-size:16px;font-style:italic;letter-spacing:1px}.hero-stamp{position:absolute;left:-24px;bottom:35px;width:84px;height:84px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-family:var(--serif);font-size:11px;text-align:center;line-height:1.15;transform:rotate(-12deg);background:#171a13}
+.archive-strip{background:#24291b;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.archive-inner{display:grid;grid-template-columns:180px 1fr auto;gap:24px;align-items:center;padding:21px 0}.archive-label{font-size:10px;letter-spacing:3px;color:var(--gold);text-transform:uppercase}.archive-quote{font-family:var(--serif);font-size:clamp(19px,2.4vw,27px);font-style:italic;color:#e7dfcb;transition:opacity .25s}.outline-btn{border:1px solid var(--gold);color:var(--gold);background:transparent;padding:11px 16px;font-size:10px;letter-spacing:1px;text-transform:uppercase;transition:.2s}.outline-btn:hover{background:var(--gold);color:#171810}
+.main-layout{display:grid;grid-template-columns:minmax(0,790px) 285px;gap:36px;padding:48px 0 80px;align-items:start}.section-heading{display:flex;align-items:end;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:22px}.section-heading h2{font-family:var(--serif);font-size:34px;font-weight:500;color:var(--paper)}.section-heading p{font-family:var(--serif);font-style:italic;color:#aaa18c;font-size:16px}.compose{background:var(--paper);color:var(--paper-ink);padding:22px;margin-bottom:26px;box-shadow:5px 6px 0 #6d5e3a55;position:relative}.compose:before{content:"";position:absolute;inset:7px;border:1px solid rgba(105,87,48,.18);pointer-events:none}.compose-head{display:flex;align-items:center;gap:12px;position:relative}.mini-portrait{width:48px;height:48px;border-radius:50%;border:2px solid var(--gold);padding:2px;object-fit:cover;object-position:center 35%}.compose-title{font-family:var(--serif);font-size:21px;font-weight:600}.verified{display:inline-grid;place-items:center;background:var(--olive);color:white;border-radius:50%;width:16px;height:16px;font:10px var(--sans);vertical-align:middle}.compose small{display:block;color:#6c6658;font-size:10px;letter-spacing:1px;text-transform:uppercase}.compose textarea{position:relative;width:100%;min-height:104px;resize:vertical;background:transparent;border:0;border-bottom:1px solid #c9bea8;padding:18px 2px 12px;color:#302f26;font-family:var(--serif);font-size:20px;line-height:1.4;outline:none}.compose textarea::placeholder{color:#938b79;font-style:italic}.compose-tools{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:14px;position:relative}.compose-tools select{background:transparent;border:1px solid #b9ad94;padding:9px;color:#494536;font-size:11px;max-width:58%}.publish{background:var(--olive);color:#fff;border:0;padding:12px 19px;text-transform:uppercase;letter-spacing:1px;font-size:10px;transition:.2s}.publish:hover{background:#69743a;transform:translateY(-2px)}.counter{font-size:10px;color:#827a68;margin-right:auto}.tabs{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 20px}.tab{background:transparent;border:1px solid #555640;color:#c6c0ad;padding:9px 13px;font-size:10px;letter-spacing:.6px;transition:.2s}.tab.active,.tab:hover{background:var(--olive);border-color:var(--olive);color:#fff}.search{width:100%;background:#1a1d17;border:1px solid #454632;color:#eee8d8;padding:12px 15px;margin-bottom:18px;font-size:12px}.search::placeholder{color:#96917e}.post{background:var(--paper);color:var(--paper-ink);margin-bottom:19px;padding:24px 25px 18px;position:relative;box-shadow:3px 4px 0 rgba(181,154,91,.17);animation:rise .35s ease both}.post:before{content:"";position:absolute;inset:6px;border:1px solid rgba(105,87,48,.16);pointer-events:none}.post-top{display:flex;align-items:center;gap:11px;position:relative}.post-top img{width:42px;height:42px;object-fit:cover;object-position:center 35%;border-radius:50%;border:2px solid var(--gold);padding:2px}.author{font-weight:700;font-size:12px}.handle{font-size:10px;color:#79715f}.post-date{margin-left:auto;font-family:var(--serif);font-style:italic;color:#817965;font-size:14px}.category-label{margin-left:53px;color:#69713b;font-size:9px;letter-spacing:1.5px;text-transform:uppercase;margin-top:10px;position:relative}.post-text{font-family:var(--serif);font-size:21px;line-height:1.5;margin:13px 8px 14px 53px;position:relative}.tags{margin-left:53px;display:flex;gap:10px;flex-wrap:wrap;position:relative}.tag{font-size:10px;color:#6a713d}.actions{display:flex;gap:22px;margin:18px 0 0 53px;padding-top:12px;border-top:1px solid #d4cbb8;position:relative}.action{border:0;background:transparent;color:#77715f;font-size:10px;transition:.2s}.action:hover,.action.active{color:#68733a}.action .pen{font-size:17px;vertical-align:-2px}.comments{display:none;margin:16px 0 0 53px;background:#ded5c2;padding:14px;position:relative}.comments.open{display:block;animation:rise .2s ease}.comment{font-family:var(--serif);font-size:15px;padding:7px 0;border-bottom:1px solid #c8bda7;overflow-wrap:anywhere}.comment strong{font-family:var(--sans);font-size:10px;color:#68713c}.reply{display:flex;gap:7px;margin-top:12px}.reply input{min-width:0;flex:1;background:#f1eadb;border:1px solid #c2b69d;padding:10px;font-size:11px;color:#302f26}.reply button{background:var(--olive);color:white;border:0;padding:8px 12px;font-size:10px}.right-column{position:sticky;top:25px}.side-card{border:1px solid var(--line);padding:19px;margin-bottom:18px;background:#191c16}.side-card h3{font-family:var(--serif);font-size:23px;font-weight:500;color:var(--paper);margin-bottom:13px}.side-card p{font-family:var(--serif);font-style:italic;font-size:17px;line-height:1.5;color:#c9c0aa}.side-card .small-cap{font:9px var(--sans);letter-spacing:2px;text-transform:uppercase;color:var(--gold);margin-bottom:10px}.topic{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid #34372a;background:transparent;color:#c9c1ae;padding:12px 0;font-family:var(--serif);font-size:17px}.topic:last-child{border:0}.topic:hover{color:var(--gold)}.side-sign{font-family:var(--script);font-size:34px;color:var(--gold);margin-top:12px}.empty{padding:35px;text-align:center;color:#c8bea8;font-family:var(--serif);font-style:italic;font-size:20px;border:1px dashed var(--line)}.toast{position:fixed;left:50%;bottom:25px;transform:translate(-50%,20px);background:var(--gold);color:#171810;padding:12px 19px;font-size:11px;letter-spacing:.5px;opacity:0;pointer-events:none;transition:.25s;z-index:20;box-shadow:0 8px 30px #0007}.toast.show{opacity:1;transform:translate(-50%,0)}footer{border-top:1px solid var(--line);padding:27px 0;text-align:center;color:#89836f;font-family:var(--serif);font-style:italic;font-size:16px}.footer-brand{font-family:var(--script);font-size:30px;color:var(--gold)}@keyframes rise{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:900px){.hero{gap:28px}.main-layout{grid-template-columns:minmax(0,1fr) 245px;gap:22px}.archive-inner{grid-template-columns:130px 1fr}.archive-inner .outline-btn{grid-column:2;justify-self:start}.hero-stamp{left:-10px}}
+@media(max-width:680px){.wrap{width:min(100% - 28px,560px)}.topline{font-size:8px;letter-spacing:1.8px}.topline .edition{font-size:13px}.hero{grid-template-columns:1fr;gap:35px;padding:45px 0 55px;text-align:center}.hero-copy{order:2}.hero-photo{order:1}.hero h1{font-size:clamp(76px,19vw,110px);margin-top:12px}.hero h1 span{margin-left:0}.subtitle,.manifesto{margin-left:auto;margin-right:auto}.manifesto{font-size:19px}.signature{font-size:39px}.portrait-frame{width:min(270px,70vw)}.portrait-caption{right:10px}.hero-stamp{left:0;bottom:12px;width:66px;height:66px;font-size:9px}.archive-inner{grid-template-columns:1fr;gap:9px;text-align:center;padding:19px 0}.archive-inner .outline-btn{grid-column:auto;justify-self:center}.main-layout{grid-template-columns:1fr;padding-top:34px}.right-column{position:static;display:grid;grid-template-columns:1fr 1fr;gap:12px}.side-card{margin:0;padding:15px}.side-card:last-child{grid-column:1/-1}.section-heading{align-items:start;display:block}.section-heading p{margin-top:3px}.post{padding:19px 15px}.post-text{margin-left:0;font-size:20px}.category-label,.tags,.actions,.comments{margin-left:0}.post-date{font-size:12px}.actions{gap:0;justify-content:space-between}.action{font-size:9px}.compose{padding:18px}.compose-tools{flex-wrap:wrap}.compose-tools select{max-width:100%;flex:1}.counter{order:3;width:100%}}
+@media(max-width:390px){.right-column{grid-template-columns:1fr}.side-card:last-child{grid-column:auto}.post-date{display:none}.category-label{margin-top:8px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <div class="topline"><span>Diario de una conciencia crítica</span><span class="edition">Lima · Una mirada desde el presente</span></div>
+    <section class="hero" aria-labelledby="site-title">
+      <div class="hero-copy">
+        <div class="eyebrow">Crónicas · Ética · Sociedad</div>
+        <h1 id="site-title">Voces de <span>Conciencia</span></h1>
+        <p class="subtitle">Cuestionar también es un acto de conciencia.</p>
+        <p class="manifesto">«No escribo para señalar desde lejos, sino para mirar de frente aquello que hemos aprendido a llamar normal. La moral de una sociedad se revela, sobre todo, en sus pequeños actos cotidianos».</p>
+        <div class="signature" id="authorSignature">MAGNA</div>
+        <div class="role">Cronista y voz principal</div>
+      </div>
+      <div class="hero-photo">
+        <div class="portrait-frame">
+          <!-- FOTO DE LA AUTORA: deja retrato-autora.jpg en la misma carpeta que index.html -->
+          <img src="retrato-autora.jpg" alt="Retrato de la autora de Voces de Conciencia" onerror="this.style.opacity='.15';this.alt='Coloca tu fotografía junto al archivo index.html';">
+        </div>
+        <div class="hero-stamp">LA VOZ<br>QUE<br>CUESTIONA</div>
+        <div class="portrait-caption">La cronista</div>
+      </div>
+    </section>
+  </div>
+</header>
+
+<section class="archive-strip">
+  <div class="wrap archive-inner">
+    <div class="archive-label">✦ Cita del día</div>
+    <blockquote class="archive-quote" id="dailyQuote">«La costumbre no convierte lo injusto en correcto; apenas consigue que dejemos de verlo».</blockquote>
+    <button class="outline-btn" id="newQuote">Nueva reflexión de archivo ↻</button>
+  </div>
+</section>
+
+<main class="wrap main-layout">
+  <section class="wall" aria-labelledby="wall-title">
+    <div class="section-heading"><div><h2 id="wall-title">Cuaderno de crónicas</h2><p>Apuntes de una observadora de su tiempo</p></div></div>
+
+    <section class="compose" id="composer" aria-label="Escribir una nueva crónica">
+      <div class="compose-head">
+        <img class="mini-portrait" src="retrato-autora.jpg" alt="Retrato de la autora">
+        <div><div class="compose-title" id="composerAuthor">MAGNA <span class="verified" title="Cuenta oficial">✓</span></div><small>Cuaderno personal · Nueva entrada</small></div>
+      </div>
+      <form id="postForm">
+        <textarea id="postText" maxlength="600" placeholder="Deja constancia de aquello que merece ser pensado…" required></textarea>
+        <div class="compose-tools">
+          <select id="postCategory" aria-label="Categoría de la crónica">
+            <option value="Moral cotidiana">Moral cotidiana</option>
+            <option value="Crítica social">Crítica social</option>
+            <option value="Reflexiones íntimas">Reflexiones íntimas</option>
+          </select>
+          <span class="counter" id="charCount">0 / 600</span>
+          <button class="publish" type="submit">Publicar crónica ↗</button>
+        </div>
+      </form>
+    </section>
+
+    <nav class="tabs" aria-label="Filtrar crónicas">
+      <button class="tab active" data-filter="Todas mis voces">Todas mis voces</button>
+      <button class="tab" data-filter="Moral cotidiana">Moral cotidiana</button>
+      <button class="tab" data-filter="Crítica social">Crítica social</button>
+      <button class="tab" data-filter="Reflexiones íntimas">Reflexiones íntimas</button>
+    </nav>
+    <input class="search" id="searchInput" type="search" placeholder="⌕ Buscar en mis crónicas y etiquetas…" aria-label="Buscar crónicas">
+    <div id="postsContainer" aria-live="polite"></div>
+  </section>
+
+  <aside class="right-column">
+    <section class="side-card"><div class="small-cap">Una nota al margen</div><h3>La conciencia no se archiva.</h3><p>Se ejercita cada vez que elegimos no participar de aquello que criticamos, incluso cuando nadie parece estar mirando.</p><div class="side-sign">La cronista</div></section>
+    <section class="side-card"><div class="small-cap">Índice temático</div><h3>Leer por asuntos</h3>
+      <button class="topic" data-filter="Moral cotidiana">01 — Moral cotidiana</button>
+      <button class="topic" data-filter="Crítica social">02 — Crítica social</button>
+      <button class="topic" data-filter="Reflexiones íntimas">03 — Reflexiones íntimas</button>
+      <button class="topic" data-filter="Todas mis voces">Ver el cuaderno completo ↗</button>
+    </section>
+    <section class="side-card"><div class="small-cap">Principio editorial</div><h3>Mirar sin excusas</h3><p>Una sociedad también se cuenta desde sus gestos mínimos: la fila que se rompe, el favor que se negocia, la verdad que se acomoda.</p></section>
+  </aside>
+</main>
+<footer><div class="wrap"><div class="footer-brand">Voces de Conciencia</div>Un diario abierto para pensar el Perú sin acostumbrarnos a sus contradicciones.</div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* PERSONALIZA AQUÍ TU NOMBRE O FIRMA. La misma firma aparece en todo el sitio. */
+const AUTHOR_NAME = 'MAGNA'; // Reemplaza este texto por tu nombre o seudónimo.
+const AUTHOR_HANDLE = '@vozprincipal';
+const PHOTO_PATH = 'retrato-autora.jpg';
+document.getElementById('authorSignature').textContent = AUTHOR_NAME;
+document.getElementById('composerAuthor').childNodes[0].textContent = AUTHOR_NAME + ' ';
+
+const quotes = [
+ '«La costumbre no convierte lo injusto en correcto; apenas consigue que dejemos de verlo».',
+ '«La criollada deja de ser ingenio cuando necesita perjudicar al prójimo para celebrarse».',
+ '«No basta indignarse ante la corrupción pública si en privado disculpamos nuestras pequeñas trampas».',
+ '«La honestidad no debería ser una rareza digna de aplauso, sino el punto de partida de la convivencia».',
+ '«Una sociedad revela su carácter en aquello que tolera cuando cree que nadie la observa».',
+ '«El silencio puede parecer prudencia, pero frente a la injusticia también puede ser una renuncia».',
+ '«La conciencia empieza cuando dejamos de buscar excusas para aquello que sabemos que está mal». '
+];
+let lastQuote = -1;
+document.getElementById('newQuote').addEventListener('click',()=>{
+ let n; do{n=Math.floor(Math.random()*quotes.length)}while(n===lastQuote&&quotes.length>1);lastQuote=n;
+ const q=document.getElementById('dailyQuote');q.style.opacity=0;setTimeout(()=>{q.textContent=quotes[n];q.style.opacity=1},180);
+});
+
+const initialPosts = [
+ {id:'c1',category:'Moral cotidiana',date:'Cuaderno I · 08:15',text:'Hay quien condena al funcionario que recibe una coima y, minutos después, presume de haber conseguido un trámite «por fuera». Cambia el escenario, no la falta. La ética no puede depender del tamaño del beneficio ni de la posibilidad de ser descubierto.',tags:['#ÉticaPeruana','#MoralCotidiana','#VozPropia'],marks:84,marked:false,comments:[{name:'Lectora del margen',text:'La coherencia se demuestra justamente en esas pequeñas decisiones.'}]},
+ {id:'c2',category:'Crítica social',date:'Cuaderno I · 09:40',text:'En nuestra vida pública abundan los discursos solemnes sobre honestidad. Sin embargo, basta que la norma estorbe un interés particular para que aparezca la excepción, el conocido que intercede y la puerta trasera. La doble moral también tiene oficina.',tags:['#Realismo1880','#DobleMoral','#Perú'],marks:112,marked:false,comments:[]},
+ {id:'c3',category:'Moral cotidiana',date:'Cuaderno I · 10:20',text:'Llamamos «viveza» a adelantarnos en la fila, aprovechar el descuido ajeno o evadir una obligación. Pero ¿qué clase de triunfo necesita que otro pierda? El ingenio merece admiración; el abuso, por más criollo que se vista, merece una pregunta incómoda.',tags:['#Criollada','#ÉticaPeruana','#SinExcusas'],marks:139,marked:false,comments:[]},
+ {id:'c4',category:'Reflexiones íntimas',date:'Cuaderno I · 11:05',text:'Me pregunto cuántas veces hemos confundido la tranquilidad con la indiferencia. Pasar de largo evita complicaciones, sí; también nos acostumbra a una ciudad donde el dolor ajeno se vuelve parte del paisaje. No quisiera aprender a mirar sin ver.',tags:['#Conciencia','#VozPropia','#Indiferencia'],marks:67,marked:false,comments:[]},
+ {id:'c5',category:'Crítica social',date:'Cuaderno I · 12:30',text:'La corrupción no siempre se anuncia con grandes titulares. A veces cabe en una firma prestada, una cifra maquillada o una recomendación que desplaza al mérito. Lo pequeño no es inocente por ser pequeño: repetido por muchos, termina sosteniendo lo grande.',tags:['#Realismo1880','#CorrupciónCotidiana','#ÉticaPeruana'],marks:156,marked:false,comments:[]},
+ {id:'c6',category:'Moral cotidiana',date:'Cuaderno I · 14:10',text:'Nos indigna que la autoridad no rinda cuentas, pero en casa enseñamos a justificar nuestras propias faltas con un «así se hace aquí». La educación moral no comienza en el estrado ni en el aula: empieza en el ejemplo que damos cuando nadie nos aplaude.',tags:['#Coherencia','#MoralCotidiana','#VozPropia'],marks:93,marked:false,comments:[]},
+ {id:'c7',category:'Reflexiones íntimas',date:'Cuaderno I · 16:00',text:'No escribo desde la superioridad de quien nunca se equivoca. Escribo desde la sospecha de que todos participamos, en distinta medida, de aquello que criticamos. La primera reforma que exige una conciencia honesta es la que no permite excluirse del examen.',tags:['#Autocrítica','#Realismo1880','#VozPropia'],marks:121,marked:false,comments:[]},
+ {id:'c8',category:'Crítica social',date:'Cuaderno I · 17:25',text:'Todavía guardo esperanza, pero no una esperanza cómoda. Quiero una ciudadanía que no confunda paciencia con resignación, ni respeto con obediencia ciega. El país no se transforma por repetir que merece algo mejor, sino por practicarlo en común.',tags:['#EsperanzaCrítica','#Ciudadanía','#ÉticaPeruana'],marks:204,marked:false,comments:[]}
+];
+const STORAGE_KEY='voces_conciencia_autora_1880_v1';
+function loadPosts(){try{const raw=localStorage.getItem(STORAGE_KEY);if(!raw)return initialPosts;const parsed=JSON.parse(raw);return Array.isArray(parsed)?parsed:initialPosts}catch(e){return initialPosts}}
+let posts=loadPosts(),activeFilter='Todas mis voces',searchTerm='';
+function savePosts(){try{localStorage.setItem(STORAGE_KEY,JSON.stringify(posts))}catch(e){toast('No se pudo guardar en este navegador.')}}
+function esc(v){return String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+const container=document.getElementById('postsContainer');
+function renderPosts(){
+ const visible=posts.filter(p=>(activeFilter==='Todas mis voces'||p.category===activeFilter)&&[p.text,p.category,...(p.tags||[])].join(' ').toLowerCase().includes(searchTerm));
+ if(!visible.length){container.innerHTML='<div class="empty">No hay crónicas en este margen. Prueba otra categoría o búsqueda.</div>';return}
+ container.innerHTML=visible.map(p=>`<article class="post" data-id="${esc(p.id)}">
+  <div class="post-top"><img src="${PHOTO_PATH}" alt=""><div><div class="author">${esc(AUTHOR_NAME)} <span class="verified" aria-label="Cuenta oficial">✓</span></div><div class="handle">${esc(AUTHOR_HANDLE)} · Cronista y voz principal</div></div><time class="post-date">${esc(p.date||'Recién escrito')}</time></div>
+  <div class="category-label">${esc(p.category)}</div><p class="post-text">${esc(p.text)}</p>
+  <div class="tags">${(p.tags||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div>
+  <div class="actions"><button class="action ${p.marked?'active':''}" data-action="mark" data-id="${esc(p.id)}" aria-pressed="${!!p.marked}"><span class="pen">✒</span> Dejar constancia · <span>${p.marks||0}</span></button><button class="action" data-action="debate" data-id="${esc(p.id)}">✧ Debatir en el margen (${(p.comments||[]).length})</button><button class="action" data-action="copy" data-id="${esc(p.id)}">▢ Copiar cita</button></div>
+  <section class="comments" id="comments-${esc(p.id)}">${(p.comments||[]).map(c=>`<div class="comment"><strong>${esc(c.name)}:</strong> ${esc(c.text)}</div>`).join('')}<form class="reply" data-id="${esc(p.id)}"><input name="reply" maxlength="260" placeholder="Escribe una nota al margen…" required aria-label="Escribe una respuesta"><button type="submit">Enviar</button></form></section>
+ </article>`).join('');
+}
+container.addEventListener('click',async e=>{const b=e.target.closest('button[data-action]');if(!b)return;const p=posts.find(x=>x.id===b.dataset.id);if(!p)return;
+ if(b.dataset.action==='mark'){p.marked=!p.marked;p.marks=Math.max(0,(p.marks||0)+(p.marked?1:-1));savePosts();renderPosts();}
+ if(b.dataset.action==='debate'){document.getElementById('comments-'+p.id).classList.toggle('open')}
+ if(b.dataset.action==='copy'){const text=`«${p.text}»\n— ${AUTHOR_NAME}\n${(p.tags||[]).join(' ')}`;try{await navigator.clipboard.writeText(text);toast('La cita quedó copiada en tu portapapeles.')}catch(err){const ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();const ok=document.execCommand('copy');ta.remove();toast(ok?'Cita copiada.':'No se pudo copiar la cita.')}}
+});
+container.addEventListener('submit',e=>{if(!e.target.matches('.reply'))return;e.preventDefault();const p=posts.find(x=>x.id===e.target.dataset.id),text=e.target.elements.reply.value.trim();if(!p||!text)return;p.comments.push({name:'Lector del margen',text});savePosts();renderPosts();document.getElementById('comments-'+p.id).classList.add('open');toast('Tu nota ha quedado en el margen.');});
+const postText=document.getElementById('postText');postText.addEventListener('input',()=>document.getElementById('charCount').textContent=postText.value.length+' / 600');
+document.getElementById('postForm').addEventListener('submit',e=>{e.preventDefault();const text=postText.value.trim();if(!text)return;const category=document.getElementById('postCategory').value;posts.unshift({id:'author-'+Date.now(),category,date:'Recién escrito',text,tags:['#ÉticaPeruana','#Realismo1880','#VozPropia'],marks:0,marked:false,comments:[]});savePosts();postText.value='';document.getElementById('charCount').textContent='0 / 600';activeFilter='Todas mis voces';searchTerm='';document.getElementById('searchInput').value='';updateTabs();renderPosts();toast('Tu nueva crónica ya está en el cuaderno.');document.getElementById('wall-title').scrollIntoView({behavior:'smooth',block:'start'});});
+function updateTabs(){document.querySelectorAll('[data-filter]').forEach(b=>b.classList.toggle('active',b.dataset.filter===activeFilter))}
+document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>{activeFilter=b.dataset.filter;updateTabs();renderPosts()}));
+document.getElementById('searchInput').addEventListener('input',e=>{searchTerm=e.target.value.toLowerCase().trim();renderPosts()});
+let toastTimer;function toast(message){const el=document.getElementById('toast');el.textContent=message;el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),2600)}
+renderPosts();updateTabs();
+</script>
+</body>
+</html>
